@@ -1,0 +1,6 @@
+Segment,Age,Annual Income (k$),Spending Score (1-100),Customers,% female
+"High income, high spend (avg age 33)",32.7,86.5,82.1,39,53.8
+"High income, low spend (avg age 41)",41.1,88.2,17.1,35,45.7
+"Low income, high spend (avg age 25)",25.3,25.7,79.4,22,59.1
+"Low income, low spend (avg age 45)",45.2,26.3,20.9,23,60.9
+"Mid income, mid spend (avg age 43)",42.7,55.3,49.5,81,59.3
